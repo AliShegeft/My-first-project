@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+      .form-wrapper {
+        background-color: white;
+        padding: 25px;
+        border-radius: 11px;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        max-width: 300px;
+        width: 100%;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 6px;
+        border: 2px solid #ccc;
+      }
+      .button-submit {
+        display: block;
+        margin: 0 auto;
+        width: 50%;
+        padding: 8px;
+        color: white;
+        background-color: #00bfa5;
+        border: none;
+        border-radius: 7px;
+        margin-top: 20px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0, 191, 165, 0.4);
+        transition: all 0.2s;
+        margin-bottom: 15px;
+      }
+      .button-submit:hover {
+        box-shadow: 0 6px 18px rgba(0, 191, 165, 0.45);
+        transform: translateY(-2px);
+      }
+      .button-submit:active {
+        box-shadow: 0 2px 6px rgba(0, 191, 165, 0.3);
+        transform: translateY(2px);
+      }
+      .button-reset {
+        background-color: #b0b0b0;
+        display: block;
+        margin: 0 auto;
+        width: 50%;
+        padding: 8px;
+        border: none;
+        border-radius: 7px;
+        margin-top: 15px;
+        cursor: pointer;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        color: #000;
+        transition: all 0.2s;
+      }
+      .button-reset:hover {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        transform: translateY(-2px);
+      }
+      .button-reset:active {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        transform: translateY(2px);
+      }
+      .checkbox {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        font-size: 13px;
+      }
+      .checkbox-input {
+        width: 15px;
+        height: 15px;
+        accent-color: green;
+      }
+      label:not(.checkbox) {
+        position: absolute;
+        left: -9999px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="form-wrapper">
+      <form action="">
+        <label for="username">username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Username"
+          required
+          autocomplete="on"
+        />
+        <label for="email">email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Email"
+          required
+          autocomplete="on"
+        />
+        <label for="password">password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Password"
+          required
+          minlength="8"
+          autocomplete="on"
+        />
+        <label for="repeat-password">repeat password</label>
+        <input
+          type="password"
+          id="repeat-password"
+          name="repeat-password"
+          placeholder="Confirm password"
+          required
+          minlength="8"
+          autocomplete="on"
+        />
+        <label class="checkbox">
+          <input class="checkbox-input" type="checkbox" name="terms" required />
+          I agree to the terms and conditions of this site.
+        </label>
+        <button class="button-submit" type="submit">sign up</button>
+        <button class="button-reset" type="reset">delete</button>
+      </form>
+    </div>
+  </body>
+</html>
